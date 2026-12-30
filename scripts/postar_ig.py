@@ -273,7 +273,7 @@ def verificar():
 def status():
     reg = ler_json(REGISTRO)
     todos, pend = fila(), pendentes(reg)
-    print(f"Na fila: {len(pend)} | publicados: {len(todos) - len(pend)} | ≈ {len(pend) / 5:.0f} dias a 5 por dia")
+    print(f"Na fila: {len(pend)} | publicados: {len(todos) - len(pend)} | ≈ {len(pend) / 2:.0f} dias a 2 por dia")
     for chave, *_ in pend[:5]:
         extra = reg.get(chave, {}).get("status")
         print(f"  próximo: {chave}" + (f"  [{extra}]" if extra else ""))
