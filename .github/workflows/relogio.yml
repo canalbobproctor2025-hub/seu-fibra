@@ -24,7 +24,7 @@ jobs:
       TZ: America/Sao_Paulo
       IG_NUVEM: "1"
       IG_MODO: sem-pagina
-      HORARIOS: "08:00,11:30,14:00,18:00,21:00"   # padrao dos outros canais
+      HORARIOS: "11:30,18:00"   # 2 por dia enquanto a fila for curta
       COMECA_EM: "2027-12-31T08:00"   # trocar pela data de estreia ao ligar
       IG_TOKEN: ${{ secrets.IG_TOKEN }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
